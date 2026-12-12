@@ -7,7 +7,7 @@ reviews	        order_id, rating, review_text
 
 
 
-Daily revenue and number of orders per city?
+Daily revenue and number of orders per restaurant city?
 orders, restaurants
 
 Top 10 restaurants by revenue each week?
