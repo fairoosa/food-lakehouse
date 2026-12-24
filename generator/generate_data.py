@@ -89,7 +89,7 @@ def make_orders(n, customers, restaurants, start):
 
     for i in range(1, n+1):
         # Generates a random order time within a 6-hour period
-        order_time = start + timedelta(seconds=random.randint(0,6*3600))
+        order_time = start + timedelta(days=random.randint(0, 59),seconds=random.randint(0, 6*3600))
         status = random.choices(
             ["DELIVERED", "CANCELLED", "PLACED"], weights=[85,8,7]
         )[0]
@@ -158,7 +158,6 @@ def main():
         write_jsonl(f"{a.out}/reviews/reviews_{tag}.json", r)
         done += size
         file_no += 1
-        start += timedelta(hours=6)
     print(f"Done: {a.orders} orders in {file_no - 1} files -> {a.out}/")
 
 

@@ -1,7 +1,21 @@
-data/
+
+# Environment variables and secrets
 .env
-*.csv
+.env.*
+!.env.example
+secrets/
+
+# Python
 __pycache__/
+*.py[cod]
+.venv/
+
+# Local data
+data/
 data2/
+*.csv
+*.json
+
+# Airflow
 airflow/.env
 airflow/logs/
